@@ -1,0 +1,70 @@
+site_name: Portfolio
+
+theme:
+  name: readthedocs
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.expand
+    - navigation.tracking
+    - toc.integrate
+    - content.code.copy
+    - content.tooltips
+    - header.autohide
+
+extra:
+  social:
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/YOUR-USERNAME
+    - icon: fontawesome/brands/github
+      link: https://github.com/YOUR-USERNAME
+    - icon: fontawesome/brands/medium
+      link: https://medium.com/@YOUR-USERNAME
+    - icon: material/web
+      link: https://YOUR-PORTFOLIO
+
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+  - pymdownx.details
+  - pymdownx.emoji
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.tabbed
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - attr_list
+
+extra_css:
+  - assets/styles.css
+
+nav:
+  - Home: index.md
+  - About Me:
+      - Presentation: about/presentation.md
+      - Education: about/education.md
+      - Experience: about/experience.md
+      - More: about/more.md
+  - Portfolio:
+      - Knowledge Hub: portfolio/knowledge-hub.md
+      - Projects: portfolio/projects.md
+      - Documentation: portfolio/documentation.md
+      - Collaboration: portfolio/collaboration.md
+  - More:
+      - University Courses: more/university-courses.md
+      - Bootcamps: more/bootcamps.md
+      - Resources: more/resources.md
