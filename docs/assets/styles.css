@@ -1,19 +1,153 @@
 :root {
-  --md-primary-fg-color: #3f51b5;
-  --md-accent-fg-color: #3f51b5;
+  --md-primary-fg-color: #2c2c2c; /* Minimal Dark Gray */
+  --md-accent-fg-color: #6b7280;  /* Subtle Gray */
+  --surface-glass: rgba(255,255,255,0.02);
+  --border-glass: rgba(0,0,0,0.08);
+  --shadow-strong: 0 1px 3px rgba(0,0,0,0.1);
 }
 
 .md-typeset h1,
 .md-typeset h2 {
-  letter-spacing: 0.2px;
+  letter-spacing: 0;
+  color: #2c2c2c;
+  font-weight: 300;
+  text-shadow: none;
 }
 
+.md-typeset {
+  color: #2c2c2c;
+}
+
+.md-typeset a {
+  color: #2c2c2c;
+  text-decoration: underline;
+}
+.md-typeset a:hover {
+  color: #6b7280;
+}
+
+/* NORMAL CURSOR */
+
+/* MINIMALISTIC BACKGROUND */
+body {
+  background: #fafafa;
+  color: #2c2c2c;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* MINIMALISTIC HEADER */
+.md-header {
+  background: #ffffff;
+  border-bottom: none;
+  box-shadow: none;
+}
+
+/* MINIMALISTIC FOOTER */
+.md-footer {
+  background: #ffffff;
+  border-top: 1px solid #e5e5e5;
+  box-shadow: none;
+  margin-top: 0;
+  padding: 1rem 0;
+}
+
+/* MINIMALISTIC LOGO */
+.md-header__button.md-logo img, .md-header__button.md-logo svg {
+  height: 2rem;
+  width: 2rem;
+  object-fit: contain;
+  filter: none;
+}
+
+/* Alternative logo styling if the above doesn't work */
+.md-header__title {
+  display: flex;
+  align-items: center;
+}
+
+.md-header__title img {
+  height: 4rem;
+  width: 4rem;
+  object-fit: contain;
+  margin-right: 0.5rem;
+}
+
+/* Force logo to be visible and larger */
+.md-header__button.md-logo {
+  padding: 0.5rem;
+}
+
+.md-header__button.md-logo img {
+  max-height: none !important;
+  max-width: none !important;
+  height: 4rem !important;
+  width: 4rem !important;
+}
+
+/* Remove white background/placeholder elements */
+.md-header__button.md-logo:not(:hover) {
+  background: transparent !important;
+}
+
+.md-header__button.md-logo::before {
+  display: none !important;
+}
+
+.md-header__button.md-logo::after {
+  display: none !important;
+}
+
+/* Hide any white background elements in header */
+.md-header__inner {
+  background: transparent !important;
+}
+
+.md-header__button {
+  background: transparent !important;
+}
+
+/* Remove any default Material theme white elements */
+.md-header__button.md-logo .md-icon {
+  display: none !important;
+}
+
+.md-sidebar--primary {
+  backdrop-filter: saturate(140%) blur(8px);
+  background: linear-gradient(180deg, rgba(15,16,32,0.30), rgba(15,16,32,0.12));
+  border-right: 1px solid var(--border-glass);
+}
+
+.md-sidebar--secondary {
+  background: transparent;
+  backdrop-filter: none;
+  border: none;
+}
+
+/* MINIMALISTIC NAVIGATION */
+.md-nav__link {
+  color: #6b7280;
+  transition: color 0.2s ease;
+}
+.md-nav__link:hover {
+  color: #2c2c2c;
+}
+.md-nav__item--active > .md-nav__link {
+  color: #2c2c2c;
+  font-weight: 500;
+  background: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* MINIMALISTIC HERO */
 .hero {
-  margin: 2rem 0 1rem;
-  padding: 2rem 1.25rem;
-  border-radius: 12px;
-  background: linear-gradient(135deg, rgba(63,81,181,0.1), rgba(63,81,181,0.03));
-  border: 1px solid rgba(63, 81, 181, 0.15);
+  margin: 0 0 2rem 0;
+  padding: 0;
+  background: none;
+  border: none;
+  box-shadow: none;
 }
 
 .hero .actions a {
@@ -21,13 +155,118 @@
   margin-right: 0.75rem;
 }
 
+/* REMOVED OLD HERO EFFECTS */
+
 .badge {
   display: inline-block;
   padding: 0.25rem 0.5rem;
   border-radius: 999px;
-  background: rgba(63,81,181,0.12);
-  color: #3f51b5;
+  background: rgba(189,147,249,0.15);
+  color: #bd93f9;
   font-weight: 600;
   font-size: 0.8rem;
 }
+
+/* Card grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin: 1.5rem 0 0;
+}
+
+/* MINIMALISTIC CARDS */
+.card {
+  padding: 1.5rem;
+  border-radius: 0;
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  transition: border-color 0.2s ease;
+  box-shadow: none;
+}
+.card:hover {
+  border-color: #2c2c2c;
+  transform: none;
+}
+
+.card a {
+  color: #2c2c2c;
+  text-decoration: underline;
+  border-bottom: none;
+}
+.card a:hover {
+  color: #6b7280;
+}
+
+/* MINIMALISTIC BUTTONS */
+.md-button, .actions a.md-button {
+  background: #2c2c2c;
+  border: 1px solid #2c2c2c;
+  color: #ffffff !important;
+  font-weight: 400;
+  box-shadow: none;
+  transition: all 0.2s ease;
+  border-radius: 0;
+}
+.md-button:hover, .actions a.md-button:hover {
+  background: #ffffff;
+  color: #2c2c2c !important;
+  border-color: #2c2c2c;
+  transform: none;
+}
+.md-button--primary {
+  background: #2c2c2c !important;
+}
+
+/* MINIMALISTIC CONTENT */
+.md-content__inner {
+  background: #ffffff;
+  border: none;
+  border-radius: 0;
+  padding: 4rem 2rem;
+  box-shadow: none;
+  margin: 2rem;
+}
+
+/* MINIMALISTIC COMPANY LOGOS */
+.company-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 1rem 0 0.5rem 0;
+  padding: 0;
+  background: none;
+  border: none;
+  border-radius: 0;
+}
+.company-logo {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  border-radius: 0;
+  background: none;
+  padding: 0;
+}
+.company-info {
+  flex: 1;
+}
+.company-info b {
+  color: #2c2c2c;
+  font-size: 1rem;
+  font-weight: 500;
+}
+.duration {
+  color: #6b7280;
+  font-size: 0.9rem;
+  font-weight: 400;
+}
+
+/* MAIN CONTAINER LAYOUT */
+.md-container {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* MINIMALISTIC DESIGN - NO ANIMATIONS */
 

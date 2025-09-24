@@ -1,17 +1,9 @@
-site_name: Portfolio
+site_name: Maheswar J.M
 
 theme:
-  name: readthedocs
-  palette:
-    - scheme: default
-      primary: indigo
-      accent: indigo
-    - scheme: slate
-      primary: indigo
-      accent: indigo
-      toggle:
-        icon: material/weather-night
-        name: Switch to dark mode
+  name: material
+  logo: assets/logo1.png
+  favicon: assets/logo1.png
   features:
     - navigation.instant
     - navigation.sections
@@ -21,50 +13,33 @@ theme:
     - content.code.copy
     - content.tooltips
     - header.autohide
+    - navigation.tabs
 
 extra:
   social:
     - icon: fontawesome/brands/linkedin
-      link: https://www.linkedin.com/in/YOUR-USERNAME
+      link: https://www.linkedin.com/in/maheswar-jm/
     - icon: fontawesome/brands/github
-      link: https://github.com/YOUR-USERNAME
+      link: https://github.com/jmmaheswar
     - icon: fontawesome/brands/medium
-      link: https://medium.com/@YOUR-USERNAME
-    - icon: material/web
-      link: https://YOUR-PORTFOLIO
+      link: https://medium.com/@maheswarjm
 
 markdown_extensions:
   - admonition
   - toc:
       permalink: true
-  - pymdownx.superfences
-  - pymdownx.details
-  - pymdownx.emoji
-  - pymdownx.highlight
-  - pymdownx.inlinehilite
-  - pymdownx.keys
-  - pymdownx.mark
-  - pymdownx.tabbed
-  - pymdownx.tasklist:
-      custom_checkbox: true
   - attr_list
 
 extra_css:
   - assets/styles.css
 
 nav:
-  - Home: index.md
-  - About Me:
-      - Presentation: about/presentation.md
-      - Education: about/education.md
-      - Experience: about/experience.md
-      - More: about/more.md
-  - Portfolio:
-      - Knowledge Hub: portfolio/knowledge-hub.md
-      - Projects: portfolio/projects.md
-      - Documentation: portfolio/documentation.md
-      - Collaboration: portfolio/collaboration.md
-  - More:
-      - University Courses: more/university-courses.md
-      - Bootcamps: more/bootcamps.md
-      - Resources: more/resources.md
+  - "🏠 Home": index.md
+  - "🚀️ Portfolio":
+      - "Education": about/education.md
+      - "Experience": about/experience.md
+      - "Projects": portfolio/projects.md
+  - "⭐ More":
+      - "University Courses": more/university-courses.md
+      - "Bootcamps": more/bootcamps.md
+      - "Resources": more/resources.md

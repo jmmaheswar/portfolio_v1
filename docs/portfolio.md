@@ -1,5 +1,5 @@
 ---
-title: Portfolio
+title: Maheswar J M
 ---
 
 # Portfolio
@@ -11,7 +11,7 @@ Experienced technical writer with 3+ years documenting SaaS products for develop
 ## Contact
 
 - Location: Dublin, Ireland
-- Phone: +353 89 423 8618
+- Phone: +353 89 XXX XXXX
 - Email: maheswarjm@gmail.com
 - LinkedIn: Add your profile link
 - GitHub: Add your profile link
